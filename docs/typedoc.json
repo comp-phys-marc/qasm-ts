@@ -14,20 +14,8 @@
   "readme": "docs-readme.md",
   "theme": "default",
   "includeVersion": true,
-  "sortEntryPoints": false,
   "categorizeByGroup": true,
   "categoryOrder": [
-    "Main Functions",
-    "AST Nodes",
-    "OpenQasm 2.0",
-    "OpenQasm 3.0",
-    "Parsing",
-    "Lexing",
-    "Error Handling",
-    "Version Management",
-    "*"
-  ],
-  "groupOrder": [
     "Main Functions",
     "AST Nodes",
     "OpenQASM 2.0",
